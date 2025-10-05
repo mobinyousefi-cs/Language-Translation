@@ -1,0 +1,11 @@
+# GUI
+tk
+
+# Translation & NLP
+googletrans==4.0.0rc1
+textblob>=0.18.0
+
+# Dev / Testing
+pytest>=8.2.0
+ruff>=0.6.9
+black>=24.8.0

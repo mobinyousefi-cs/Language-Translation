@@ -1,0 +1,33 @@
+[project]
+name = "langtranslator"
+version = "0.1.0"
+description = "Language Translator (Tkinter GUI + CLI) using googletrans and textblob."
+authors = [{ name = "Mobin Yousefi", email = "mobinyousefi@example.com" }]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "googletrans==4.0.0rc1",
+    "textblob>=0.18.0",
+]
+
+[project.scripts]
+langtranslator = "langtranslator.main:cli_main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 100
+target-version = ["py39", "py310", "py311", "py312", "py313"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+select = ["E", "F", "I", "UP", "B"]
+ignore = []
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
